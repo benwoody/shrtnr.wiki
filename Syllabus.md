@@ -50,7 +50,7 @@ To make the most out of our time in class, it is important to actively participa
 
 **Week 3:** Authentication
 
-**Week 4:** Building APIs and Rails Engines
+**Week 4:** Building APIs
 
 **Week 5:** Background Jobs
 
