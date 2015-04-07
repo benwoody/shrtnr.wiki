@@ -46,9 +46,9 @@ To make the most out of our time in class, it is important to actively participa
 
 **Week 1:** Ruby on Rails Essentials (Class Intro)
 
-**Week 2:** Integrating 3rd Party Services/Email
+**Week 2:** Authentication with OAuth
 
-**Week 3:** Authentication
+**Week 3:** Integrating 3rd Party Services and Email
 
 **Week 4:** Building APIs
 
