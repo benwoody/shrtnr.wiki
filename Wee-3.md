@@ -1,4 +1,4 @@
-# Week 2
+# Week 3
 
 ## Homework (due before next class):
 Choose 1 or both:
