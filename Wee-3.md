@@ -12,6 +12,6 @@ Choose 1 or both:
 * [HTTParty](https://github.com/jnunemaker/httparty)
 * [WebMock](https://github.com/bblimke/webmock)
 * [VCR](https://github.com/vcr/vcr)
-* [Gourmet Service Objects***](http://brewhouse.io/blog/2014/04/30/gourmet-service-objects.html)
+* [Gourmet Service Objects](http://brewhouse.io/blog/2014/04/30/gourmet-service-objects.html)
 * [Try Git](https://try.github.io/levels/1/challenges/1) - If you're wanting more Git practice
 * [Programmable Web - List of APIs](http://www.programmableweb.com/apis/directory)
