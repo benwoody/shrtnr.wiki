@@ -1,5 +1,7 @@
 # Week 4
 
+### Be sure to email me your groups project idea and your lightning talk idea before class!
+
 ## Homework (due before next class):
 * Add JSON endpoint to the LinksController
   - Add API endpoint for #show action
