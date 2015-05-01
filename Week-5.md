@@ -1,0 +1,20 @@
+# Week 5
+
+## Homework (due before next class):
+* NO HOMEWORK!
+
+## Slides: 
+[https://speakerdeck.com/benwoodall/uw-advanced-rails-week-5](https://speakerdeck.com/benwoodall/uw-advanced-rails-week-5)
+
+## Videos:
+[Video 1](https://www.dropbox.com/s/f08np56awnuufjq/Week5.mov?dl=0)
+
+
+## Extra:
+* [Delayed Job](http://github.com/collectiveidea/delayed_job)
+* [Resque](http://github.com/resque/resque)
+* [Sidekiq](http://sidekiq.org/)
+* [#deliver_later](edgeapi.rubyonrails.org/classes/ActionMailer/MessageDelivery.html#method-i-deliver_later)
+* [Active Job Basics](http://edgeguides.rubyonrails.org/active_job_basics.html)
+* [Merge of ActiveJob](https://github.com/rails/rails/commit/49c9f850fa3e2484e3aaf20b2479f61b1cc9375e)
+
