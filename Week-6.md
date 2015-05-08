@@ -7,7 +7,7 @@
 [https://speakerdeck.com/benwoodall/week-6](https://speakerdeck.com/benwoodall/week-6)
 
 ## Videos:
-[Video](https://www.dropbox.com/s/f08np56awnuufjq/Week5.mov?dl=0)
+[Video](https://www.dropbox.com/s/3qz2nxibki2c5rw/Meet%20Now%205-7-15%2C%205.58%20PM.mov?dl=0)
 
 ## Extra:
 * [Caching with Rails: An overview](http://guides.rubyonrails.org/caching_with_rails.html)
