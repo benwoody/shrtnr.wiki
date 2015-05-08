@@ -7,8 +7,16 @@
 [https://speakerdeck.com/benwoodall/week-6](https://speakerdeck.com/benwoodall/week-6)
 
 ## Videos:
-[Video 1](https://www.dropbox.com/s/f08np56awnuufjq/Week5.mov?dl=0)
+[Video](https://www.dropbox.com/s/f08np56awnuufjq/Week5.mov?dl=0)
 
 ## Extra:
-* [Delayed Job](http://github.com/collectiveidea/delayed_job)
+* [Caching with Rails: An overview](http://guides.rubyonrails.org/caching_with_rails.html)
+* [Eager Loading](http://blog.arkency.com/2013/12/rails4-preloading/)
+* [Active Record Query Interface](http://guides.rubyonrails.org/active_record_querying.html)
+* [rack-mini-profiler](https://github.com/MiniProfiler/rack-mini-profiler)
+* [bullet](https://github.com/flyerhzm/bullet)
+* [brakeman](http://brakemanscanner.org/)
+* [rails_best_practices](https://github.com/railsbp/rails_best_practices)
+* [rubocop](https://github.com/bbatsov/rubocop)
+* [rubycritic](https://github.com/whitesmith/rubycritic)
 
