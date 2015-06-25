@@ -2,6 +2,7 @@
 
 ## Homework (due before next class):
 * Write integration tests for creating a short URL and creating a User
+* Write functional test for Settings controller
 * Email me your team and class project idea
 * Start thinking about a lightning talk
 
