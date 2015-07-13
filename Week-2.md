@@ -6,6 +6,9 @@
 ## Slides: 
 [https://speakerdeck.com/benwoodall/uw-advanced-rails-week-2](https://speakerdeck.com/benwoodall/uw-advanced-rails-week-2)
 
+## Video:
+[http://uweoconnect.extn.washington.edu/p210rc9oftz/](http://uweoconnect.extn.washington.edu/p210rc9oftz/)
+
 ## Extra:
 * [eliotsykes/rspec-rails-examples](https://github.com/eliotsykes/rspec-rails-examples)
 * [Better Specs](http://betterspecs.org/)
