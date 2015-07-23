@@ -38,6 +38,20 @@ We will use Github issues and wiki for assignments, updates, and documentation. 
 
 Students must attend 80% of class sessions.  Advanced Topics in Rails is a Pass/Fail course.  Active class participation will make up 20% of the students grade.  The student project will constitute 50% of the final grade, and a class presentation will make up the final 30%. 
 
+## Group Project:
+
+There will be a group/pair project due at the end of the quarter.  Each student in the group will be required to work equally on a project of their choosing.  Breaking the project into Github issues and dividing the issues up will help with this. 
+
+## Requirements for the group project:
+
+Use some form of authentication (Devise, OAuth, has_secure_password)
+Add at least one Mailer to your app
+Have at least one form in your app that allows for adding/editing/deleting from a model
+You will need to test the app! (RSpec or Minitest)  Every test MUST PASS!
+Before you show off your app at the end of the quarter, it will need to be deployed to Heroku (We'll go over this in class)
+
+You will not be graded on design, but please use proper HTML and CSS.  I recommend frameworks such as Bootstrap or Zurb.
+
 ## Policies and Values:
 
 To make the most out of our time in class, it is important to actively participate in class discussions. While the class projects are to be completed in a group setting, it is up to the individual to ask questions if they do not feel confident or grasp the concepts presented during each class.
