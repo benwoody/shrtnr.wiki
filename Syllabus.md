@@ -44,11 +44,11 @@ There will be a group/pair project due at the end of the quarter.  Each student 
 
 ## Requirements for the group project:
 
-Use some form of authentication (Devise, OAuth, has_secure_password)
-Add at least one Mailer to your app
-Have at least one form in your app that allows for adding/editing/deleting from a model
-You will need to test the app! (RSpec or Minitest)  Every test MUST PASS!
-Before you show off your app at the end of the quarter, it will need to be deployed to Heroku (We'll go over this in class)
+* Use some form of authentication (Devise, OAuth, has_secure_password)
+* Add at least one Mailer to your app
+* Have at least one form in your app that allows for adding/editing/deleting from a model
+* You will need to test the app! (RSpec or Minitest)  Every test MUST PASS!
+* Before you show off your app at the end of the quarter, it will need to be deployed to Heroku (We'll go over this in class)
 
 You will not be graded on design, but please use proper HTML and CSS.  I recommend frameworks such as Bootstrap or Zurb.
 
