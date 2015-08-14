@@ -7,7 +7,7 @@
 [https://speakerdeck.com/benwoodall/uw-advanced-rails-week-7](https://speakerdeck.com/benwoodall/uw-advanced-rails-week-7)
 
 ## Videos:
-[Video](https://www.dropbox.com/s/75n6p0w4f8pu3mr/Meet%20Now%205-14-15%2C%206.03%20PM.mov?dl=0)
+[Video](http://uweoconnect.extn.washington.edu/p77trsvqa35/)
 
 ## Extra:
 * [Working with JavaScript in Rails](http://edgeguides.rubyonrails.org/working_with_javascript_in_rails.html)
