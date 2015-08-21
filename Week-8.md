@@ -7,7 +7,7 @@
 [https://speakerdeck.com/benwoodall/uw-advanced-rails-week-8](https://speakerdeck.com/benwoodall/uw-advanced-rails-week-8)
 
 ## Videos:
-[Video](https://www.dropbox.com/s/8d6ntslqhuppgnj/Meet%20Now%205-21-15%2C%207.17%20PM.mov?dl=0)
+[Video](http://uweoconnect.extn.washington.edu/p14er4n98s7/)
 
 ## Extra:
 * [Postgres.app for OS X](http://postgresapp.com)
@@ -19,4 +19,3 @@
 * [Docker](https://www.docker.com/)
 * [Capistrano](http://capistranorb.com/)
 * [Chef](http://chef.io)
-
